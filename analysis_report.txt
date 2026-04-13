@@ -1,0 +1,5 @@
+File Type Processed: CSV
+Total Records: 5
+Average Score: 80.4
+Highest Score: 95.0
+Lowest Score: 60.0

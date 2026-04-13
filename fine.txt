@@ -1,0 +1,6 @@
+name,group,score
+Ali,CS-101,85
+Sabina,CS-102,90
+Arman,CS-103,78
+Aida,CS-101,88
+Nurlan,CS-104,91

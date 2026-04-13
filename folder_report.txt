@@ -1,0 +1,21 @@
+Directory report:C:\Users\Али\PycharmProjects\PythonProject3
+Total number of files:11
+------------------------------
+Количество файлов по расширениям:
+  .py: 1
+  .csv: 3
+  .txt: 5
+  .json: 2
+------------------------------
+Список всех имен файлов:
+  - 1.py
+  - above_average.csv
+  - analysis_report.txt
+  - contacts.json
+  - data.csv
+  - folder_report.txt
+  - funny.txt
+  - library.json
+  - point.txt
+  - students.csv
+  - user_data.txt
